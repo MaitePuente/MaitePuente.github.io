@@ -32,6 +32,7 @@ El portfolio presenta proyectos personales y colaborativos relacionados con:
 Entre ellos:
 
 - PDF-EXTRACTEXT
+- Microservicio extractor de PDF
 - Aventuras Deportivas
 - UniTrack
 - Aventura Amarilla
@@ -59,6 +60,7 @@ Entre ellos:
 │   ├── images/
 │   ├── projects/
 │   └── cv/
+│       └── maite-puente-cv.pdf
 └── README.md
 ```
 

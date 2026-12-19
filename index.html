@@ -22,8 +22,7 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menú</button>
       <div class="nav-links" id="nav-links">
         <a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#habilidades">Habilidades</a><a href="#contacto">Contacto</a>
-        <a class="button button-small cv-link" href="assets/cv/maite-puente-cv.pdf" download hidden>Descargar CV <span aria-hidden="true">↓</span></a>
-        <span class="cv-pending" title="El CV todavía no está disponible">CV próximamente</span>
+        <a class="button button-small cv-link" href="assets/cv/maite-puente-cv.pdf" download>Descargar CV <span aria-hidden="true">↓</span></a>
       </div>
     </nav>
   </header>
@@ -56,7 +55,7 @@
         <article class="project-card project-featured reveal">
           <!-- Agregar una captura real en este espacio y quitar hidden del figure. -->
           <figure class="project-media" hidden></figure>
-          <div class="project-top"><span class="project-number" aria-hidden="true">01</span><div class="project-badges"><span class="badge">Proyecto colaborativo</span></div></div>
+          <div class="project-top"><span class="project-number" aria-hidden="true">01</span><div class="project-badges"><span class="badge">Proyecto colaborativo</span><span class="badge badge-status">Finalizado</span></div></div>
           <p class="project-context">UTN</p><h3>PDF-EXTRACTEXT</h3>
           <p>Participé en el desarrollo del backend para procesamiento y persistencia de PDFs. Implementé la persistencia de documentos, detección de duplicados mediante checksum SHA-256, respuestas HTTP 409 e índice único en MongoDB. También incorporé pruebas unitarias e integración para validar estos flujos.</p>
           <ul class="tags" aria-label="Tecnologías de PDF-EXTRACTEXT"><li>Python</li><li>FastAPI</li><li>MongoDB</li><li>Docker</li><li>pytest</li></ul>
@@ -64,7 +63,15 @@
         </article>
         <article class="project-card project-featured reveal">
           <figure class="project-media" hidden></figure>
-          <div class="project-top"><span class="project-number" aria-hidden="true">02</span><div class="project-badges"><span class="badge">Proyecto colaborativo</span><span class="badge badge-status">En desarrollo</span></div></div>
+          <div class="project-top"><span class="project-number" aria-hidden="true">02</span><div class="project-badges"><span class="badge">Proyecto académico</span><span class="badge badge-status">Finalizado</span></div></div>
+          <p class="project-context">Proyecto académico · UTN</p><h3>Microservicio extractor de PDF</h3>
+          <p>Desarrollé un microservicio con FastAPI que extrae texto de archivos PDF y lo convierte a Markdown. Integré caché con Redis, configuré el servicio con Docker y Traefik y preparé pruebas de carga con k6 para documentar el rendimiento con y sin caché.</p>
+          <ul class="tags" aria-label="Tecnologías del Microservicio extractor de PDF"><li>Python</li><li>FastAPI</li><li>Redis</li><li>Docker</li><li>Traefik</li><li>k6</li></ul>
+          <div class="project-links"><a class="button" href="https://github.com/MaitePuente/pdf-extractor-service" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio del Microservicio extractor de PDF">Ver repositorio <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card project-featured reveal">
+          <figure class="project-media" hidden></figure>
+          <div class="project-top"><span class="project-number" aria-hidden="true">03</span><div class="project-badges"><span class="badge">Proyecto colaborativo</span><span class="badge badge-status">En desarrollo</span></div></div>
           <p class="project-context">UTN Extensión e Innovación</p><h3>Aventuras Deportivas</h3>
           <p>Participo en el desarrollo de una plataforma para gestión de eventos deportivos y tracking GPS. Trabajé en configuración y documentación técnica del backend, PostgreSQL/PostGIS, migraciones con Alembic y validación del entorno con Docker Compose.</p>
           <ul class="tags" aria-label="Tecnologías de Aventuras Deportivas"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>PostGIS</li><li>SQLAlchemy</li><li>Alembic</li><li>Docker</li></ul>
@@ -72,14 +79,14 @@
         </article>
         <article class="project-card reveal">
           <figure class="project-media" hidden></figure>
-          <div class="project-top"><span class="project-number" aria-hidden="true">03</span><div class="project-badges"><span class="badge">Proyecto personal</span><span class="badge badge-status">En desarrollo</span></div></div>
+          <div class="project-top"><span class="project-number" aria-hidden="true">04</span><div class="project-badges"><span class="badge">Proyecto personal</span><span class="badge badge-status">En desarrollo</span></div></div>
           <h3>UniTrack</h3><p>Desarrollo una aplicación web personal para organización académica utilizando Python, FastAPI y Jinja2. El proyecto aplica una arquitectura modular, validaciones de dominio y pruebas automatizadas.</p>
           <ul class="tags" aria-label="Tecnologías de UniTrack"><li>Python</li><li>FastAPI</li><li>HTML</li><li>CSS</li><li>Jinja2</li></ul>
           <div class="project-links"><a class="button" href="https://github.com/MaitePuente/UniTrack" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio de UniTrack">Ver repositorio <span aria-hidden="true">↗</span></a></div>
         </article>
         <article class="project-card reveal">
           <figure class="project-media" hidden></figure>
-          <div class="project-top"><span class="project-number" aria-hidden="true">04</span><div class="project-badges"><span class="badge">Proyecto individual</span><span class="badge badge-status">Finalizado</span></div></div>
+          <div class="project-top"><span class="project-number" aria-hidden="true">05</span><div class="project-badges"><span class="badge">Proyecto individual</span><span class="badge badge-status">Finalizado</span></div></div>
           <h3>Aventura Amarilla</h3><p>Diseñé y desarrollé un videojuego 2D completo con Python y Pygame, incluyendo tres niveles, físicas, colisiones, enemigos, plataformas móviles y recursos gráficos propios.</p>
           <ul class="tags" aria-label="Tecnologías de Aventura Amarilla"><li>Python</li><li>Pygame</li><li>Piskel</li></ul>
           <div class="project-links"><a class="button" href="https://github.com/MaitePuente/aventura-amarilla-pygame" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio de Aventura Amarilla">Ver repositorio <span aria-hidden="true">↗</span></a></div>
@@ -93,7 +100,7 @@
       <div><h3>Herramientas</h3><ul><li>Git</li><li>GitHub</li><li>Docker</li><li>pytest</li><li>Visual Studio Code</li></ul></div>
       <div><h3>Diseño</h3><ul><li>UML</li><li>Modelado de datos</li><li>Diseño de software</li><li>Arquitectura en capas</li></ul></div>
     </div></div></section>
-    <section class="section container section-grid reveal" id="formacion" aria-labelledby="education-title"><div><p class="eyebrow">04 / FORMACIÓN</p><h2 id="education-title">Formación académica.</h2></div><div class="education"><p class="education-status">3.º año en curso</p><h3>Ingeniería en Sistemas de Información</h3><p>Universidad Tecnológica Nacional<br><span>Facultad Regional San Rafael</span></p></div></section>
+    <section class="section container section-grid reveal" id="formacion" aria-labelledby="education-title"><div><p class="eyebrow">04 / FORMACIÓN</p><h2 id="education-title">Formación académica.</h2></div><div class="education"><p class="education-status">4.º año en curso</p><h3>Ingeniería en Sistemas de Información</h3><p>Universidad Tecnológica Nacional<br><span>Facultad Regional San Rafael</span></p></div></section>
     <section class="section contact" id="contacto" aria-labelledby="contact-title"><div class="container section-grid reveal"><div><p class="eyebrow">05 / CONTACTO</p><h2 id="contact-title">¿Trabajamos juntos?</h2></div><div><p class="lead">Estoy buscando oportunidades donde pueda seguir aprendiendo y aportar en proyectos reales. Si tenés una propuesta, un proyecto o querés conocer mejor mi trabajo, podés escribirme.</p><a class="email-link" href="mailto:puentemaite.work@gmail.com">puentemaite.work@gmail.com <span aria-hidden="true">↗</span></a><div class="contact-links"><a href="mailto:puentemaite.work@gmail.com">Email <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/maite-puente-a01175214" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/MaitePuente" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
       <span class="discord-contact">Discord <strong>maitepuente</strong></span>
       </div><p class="availability">Disponible para trabajo remoto.<br>Posibilidad de modalidad híbrida en San Rafael, Mendoza.</p></div></div></section>

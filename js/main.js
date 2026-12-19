@@ -1,11 +1,3 @@
-// Activar únicamente después de agregar el PDF en assets/cv/.
-const cvAvailable = false;
-
-if (cvAvailable) {
-  document.querySelector('.cv-link').hidden = false;
-  document.querySelector('.cv-pending').hidden = true;
-}
-
 const menuButton = document.querySelector('.menu-toggle');
 const navLinks = document.querySelector('.nav-links');
 const mobile = window.matchMedia('(max-width: 1023px)');
